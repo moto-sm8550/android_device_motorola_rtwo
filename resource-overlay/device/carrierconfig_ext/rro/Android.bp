@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "CarrierConfigOverlayExt",
+    theme: "CarrierConfigOverlayExt",
+    sdk_version: "current",
+    aaptflags: ["--keep-raw-values"],
+    product_specific: true,
+}
