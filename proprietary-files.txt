@@ -70,10 +70,7 @@ vendor/lib64/com.qualcomm.mcx.policy.xr.so
 vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
 vendor/lib64/cud_model_raw.tflite
 vendor/lib64/libAncHumanSegFigureFusion.so
-vendor/lib64/libFace3DTA.so
-vendor/lib64/libFace3D_hlos.so
 vendor/lib64/libPlatformValidatorShared.so
-vendor/lib64/libQ6MSFR_manager_stub.so
 vendor/lib64/libSNPE.so
 vendor/lib64/libSnpeHtpPrepare.so
 vendor/lib64/libSnpeHtpV73Stub.so
@@ -105,7 +102,6 @@ vendor/lib64/libcommonchiutils.so
 vendor/lib64/libcud_model_raw.so
 vendor/lib64/libdlrmsc.so
 vendor/lib64/libeye_tracking_dsp_sample_stub.so
-vendor/lib64/libface3d_dev.so
 vendor/lib64/libfcell.so
 vendor/lib64/libhdr10plus.so
 vendor/lib64/libhme.so
