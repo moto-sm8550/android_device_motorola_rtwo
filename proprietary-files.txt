@@ -459,3 +459,6 @@ vendor/firmware/goodix-csot01-gt9916P-3206151d-62cbe0fe-rtwo.bin
 vendor/firmware/goodix-tm-gt9916P-22121302-6398384b-rtwo.bin
 vendor/firmware/tm_goodix_cfg_group.bin
 vendor/firmware/tm_goodix_test_limits_255.csv
+
+# ArcSoft face unlock (Motorola's MotoFaceUnlockArcSoft app ships the SDK)
+product/priv-app/MotoFaceUnlockArcSoft/lib/arm64/libarcsoft_faceid.so:vendor/lib64/libarcsoft_faceid.so|0542f88a08ac66c4368d3c968a7ade629e6269bf
