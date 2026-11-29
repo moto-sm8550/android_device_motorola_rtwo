@@ -49,6 +49,10 @@ PRODUCT_COPY_FILES += \
 # Dex-pre-opt exclusions
 $(call add-product-dex-preopt-module-config,MotoSignatureApp,disable)
 
+# Face probe (ships the ArcSoft SDK, no face engine to front)
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.face-arcprobe.motorola
+
 # Fingerprint
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.3-service.moto_sm8550_fod
