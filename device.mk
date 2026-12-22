@@ -27,6 +27,7 @@ $(call inherit-product, device/motorola/sm8550-common/common.mk)
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
+    LineageSettingsDevice \
     LineageSystemUIDevice \
     ProductFrameworksResDevice \
     SettingsResDevice \
@@ -50,6 +51,13 @@ PRODUCT_COPY_FILES += \
 
 # Dex-pre-opt exclusions
 $(call add-product-dex-preopt-module-config,MotoSignatureApp,disable)
+
+# Face unlock
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.face-service.arcsoft.motorola
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml
 
 # Fingerprint
 PRODUCT_PACKAGES += \
