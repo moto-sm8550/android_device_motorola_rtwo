@@ -12,3 +12,6 @@ ro.camera.enableCamera1MaxZsl=1
 
 # Fingerprint
 ro.hardware.fingerprint=goodix
+
+# Sensors
+ro.vendor.sensors.front_light_compensate=true
